@@ -18,6 +18,9 @@ map(function, iterable, ...)
 ## 반환값
 - 이터레이터로, 각 요소를 필요할 떄마다 생성
 - map 객체는 메모리 주소를 출력하며, 리스트로 변환하여 사용하여야함
+```python
+# return : <map object at 0x7f8e8b0f2e50>
+```
 
 ## 사용예
 #### 1. 단일 반복 가능한 객체
