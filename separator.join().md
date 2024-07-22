@@ -36,6 +36,10 @@ print(result)  # 출력: ""
 ```
 
 ## 사용예
+> [!tip]
+> ```'\n'.join(['1', '2', '3'])```의 경우
+> 1,2,3 사이에 \n이 삽입됨 => "1\n2\n3"
+
 #### 공백을 사용하여 문자열 결합
 ```python
 words = ['Hello', 'world', 'this', 'is', 'Python']
