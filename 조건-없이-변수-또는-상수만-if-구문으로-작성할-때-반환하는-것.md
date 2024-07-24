@@ -7,7 +7,8 @@ results = []
 if results:
 ```
 위처럼 if 구문에 아무런 조건이 없이 변수 또는 상수만 있다면 if는 어떤 값을 반환할까?  
-True? or Flase?
+True? or Flase?  
+
 
 ## 타입에 따른 if구문의 반환 값
 ### 빈 컨테이너 (리스트, 튜플, 사전, 집합 등) : False
